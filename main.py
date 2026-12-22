@@ -9,8 +9,9 @@ import os
 import sys
 
 COMPLAINT = (
-    "I'm the Christmas tree, holding up ornaments and lights all night, "
-    "and nobody refilled my water bowl."
+    "The crooked star, the lights and an ornament since December 1st — "
+    "I held them up all night while everyone slept; the water bowl stayed dry, "
+    "and the cat laughed."
 )
 
 MAX_CHARS = 200
